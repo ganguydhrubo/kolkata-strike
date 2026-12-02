@@ -1,0 +1,6 @@
+{
+  "name": "Kolkata Strike (কলকাতা স্ট্রাইক)",
+  "description": "A fast-paced, lightweight Indian browser-based 3D multiplayer FPS game set in the streets of Kolkata. Built by Dhrubo AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
